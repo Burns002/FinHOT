@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-09-29T15:30:00+08:00",
+  "groups": [
+    {"market":"A股","quotes":[
+      {"name":"上证指数","value":3421.56,"change":18.32,"changePct":0.54},
+      {"name":"深证成指","value":10987.21,"change":-42.10,"changePct":-0.38},
+      {"name":"创业板指","value":2210.45,"change":9.88,"changePct":0.45},
+      {"name":"科创50","value":987.34,"change":12.50,"changePct":1.28},
+      {"name":"沪深300","value":4012.77,"change":6.21,"changePct":0.16},
+      {"name":"中证500","value":6123.98,"change":-15.40,"changePct":-0.25}
+    ]},
+    {"market":"港股","quotes":[
+      {"name":"恒生指数","value":19876.54,"change":124.30,"changePct":0.63},
+      {"name":"恒生科技","value":4321.09,"change":28.70,"changePct":0.67},
+      {"name":"国企指数","value":6789.21,"change":31.50,"changePct":0.47}
+    ]},
+    {"market":"美股","quotes":[
+      {"name":"道琼斯","value":42110.23,"change":-88.45,"changePct":-0.21},
+      {"name":"纳斯达克","value":18342.67,"change":55.12,"changePct":0.30},
+      {"name":"标普500","value":5712.88,"change":7.34,"changePct":0.13},
+      {"name":"纳斯达克100","value":20110.45,"change":62.10,"changePct":0.31}
+    ]},
+    {"market":"大宗商品","quotes":[
+      {"name":"黄金","value":2789.40,"change":14.20,"changePct":0.51},
+      {"name":"白银","value":32.18,"change":-0.22,"changePct":-0.68},
+      {"name":"原油","value":71.55,"change":-0.95,"changePct":-1.31},
+      {"name":"铜","value":9310.00,"change":42.50,"changePct":0.46}
+    ]},
+    {"market":"外汇","quotes":[
+      {"name":"USD/CNY","value":7.0821,"change":-0.0123,"changePct":-0.17},
+      {"name":"EUR/USD","value":1.0842,"change":0.0011,"changePct":0.10},
+      {"name":"USD/JPY","value":148.32,"change":0.45,"changePct":0.30}
+    ]}
+  ]
+}

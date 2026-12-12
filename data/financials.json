@@ -1,0 +1,10 @@
+{
+  "earnings": [
+    {"companyId":"nvidia","period":"2026Q2","reportedAt":"2026-08-27","revenue":46000,"revenueUnit":"百万美元","revenueYoy":0.56,"netProfit":16800,"netProfitUnit":"百万美元","netProfitYoy":0.59,"eps":6.82,"estimateEps":6.40,"beat":true,"highlight":"数据中心收入同比 +154%，Blackwell 产能爬坡顺利。"},
+    {"companyId":"byd","period":"2026Q2","reportedAt":"2026-08-29","revenue":245000,"revenueUnit":"百万元人民币","revenueYoy":0.27,"netProfit":11500,"netProfitUnit":"百万元人民币","netProfitYoy":0.31,"eps":3.95,"estimateEps":3.70,"beat":true,"highlight":"海外销量创新高，高端化带动单车毛利改善。"},
+    {"companyId":"catl","period":"2026Q2","reportedAt":"2026-08-30","revenue":112000,"revenueUnit":"百万元人民币","revenueYoy":0.18,"netProfit":15200,"netProfitUnit":"百万元人民币","netProfitYoy":0.22,"eps":6.10,"estimateEps":6.00,"beat":true,"highlight":"储能出货高增，海外订单占比提升。"},
+    {"companyId":"cmbank","period":"2026Q2","reportedAt":"2026-08-25","revenue":180000,"revenueUnit":"百万元人民币","revenueYoy":0.04,"netProfit":41000,"netProfitUnit":"百万元人民币","netProfitYoy":0.06,"eps":1.62,"estimateEps":1.60,"beat":true,"highlight":"零售 AUM 稳健，不良率保持低位。"},
+    {"companyId":"alibaba","period":"2026Q2","reportedAt":"2026-08-15","revenue":248000,"revenueUnit":"百万元人民币","revenueYoy":0.09,"netProfit":35000,"netProfitUnit":"百万元人民币","netProfitYoy":0.12,"eps":1.85,"estimateEps":1.80,"beat":true,"highlight":"云业务恢复加速，AI 相关收入高增。"},
+    {"companyId":"jpm","period":"2026Q2","reportedAt":"2026-07-14","revenue":45000,"revenueUnit":"百万美元","revenueYoy":0.11,"netProfit":14500,"netProfitUnit":"百万美元","netProfitYoy":0.15,"eps":4.95,"estimateEps":4.80,"beat":true,"highlight":"净息差企稳，投行业务回暖。"}
+  ]
+}

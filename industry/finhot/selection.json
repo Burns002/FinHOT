@@ -1,0 +1,28 @@
+{
+  "note": "评分门槛与权重。对齐 AIHOT：两次评分之和 ≥ 2×门槛 才入选。S/A/B/C 对应 AIHOT 的 T1/T1_5/T2 概念。门槛为财经场景初始值，需用 gold 样本校准（见 docs/calibration.md）。",
+  "tiers": {
+    "S": {"label":"官方一手","threshold":52,"weight":1.00},
+    "A": {"label":"专业财经媒体","threshold":55,"weight":0.80},
+    "B": {"label":"行业/机构媒体","threshold":58,"weight":0.50},
+    "C": {"label":"社媒补充","threshold":82,"weight":0.30,"participationMode":"hot_signal"}
+  },
+  "itemTypeWeights": {
+    "policy":1.2,"earnings":1.15,"market_move":1.0,"event":1.0,"analysis":0.9,"social":0.5
+  },
+  "scoreDimensions": [
+    {"key":"importance","label":"重要性","weight":0.30},
+    {"key":"timeliness","label":"时效性","weight":0.20},
+    {"key":"impact","label":"市场影响","weight":0.25},
+    {"key":"scarcity","label":"稀缺性","weight":0.15},
+    {"key":"credibility","label":"可信度","weight":0.10}
+  ],
+  "hotness": {
+    "note": "事件级热度，而非文章数量级热度。重点防止同一媒体重复发文造成虚假热度。",
+    "formula": "hotness = sourceCountEffective × Σ(sourceWeight) × timeDecay × (1+marketImpact) × (1+growthRate)",
+    "timeDecay": {"halfLifeHours":24,"min":0.25},
+    "marketImpactScale":1.0,
+    "growthRateScale":0.5,
+    "dedupWithinSource":true,
+    "duplicatePenalty":0.3
+  }
+}

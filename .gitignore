@@ -1,0 +1,15 @@
+# 依赖
+node_modules/
+
+# 本地环境与密钥（严禁提交）
+.env
+.env.local
+.env.*.local
+
+# 运行时状态数据（采集文章、行情快照、自选、简报、日志、告警、AI 预算回执）
+data/state/
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+*.log

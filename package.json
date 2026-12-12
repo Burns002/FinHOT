@@ -1,0 +1,19 @@
+{
+  "name": "finhot",
+  "version": "1.0.0",
+  "description": "FinHOT 金融资讯站：基于 AIHOT 开源框架，复用其采集→去重→AI筛选→事件聚簇→热点计算→AI摘要→日报管线，增加行情、公司、行业、财报、事件日历等金融模块。",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "pipeline": "node -e \"import('./lib/pipeline.js').then(m=>m.runPipeline()).then(r=>{console.log(JSON.stringify(r.stats,null,2)); console.log('events:', r.state.events.map(e=>e.title+' hot='+e.hotness+' src='+e.sourceCount));})\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fast-xml-parser": "^5.11.2"
+  }
+}

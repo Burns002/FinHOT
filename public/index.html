@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FinHOT · 金融资讯站</title>
+  <meta name="color-scheme" content="light dark" />
+  <script>(function(){try{var m=localStorage.getItem('finhot.theme')||'light';var d=m==='dark'||(m==='auto'&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111111'/><text x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='-apple-system,sans-serif' font-weight='700'>F</text></svg>" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="lg-motion-bg" aria-hidden="true">
+    <i class="b1"></i>
+    <i class="b2"></i>
+    <i class="b3"></i>
+  </div>
+
+  <div class="topbar-shell">
+    <header class="topbar">
+      <div class="brand" onclick="location.hash='#/home'">
+        <span class="logo">F</span>
+        <span class="brand-name">FinHOT</span>
+      </div>
+      <nav class="nav" id="nav">
+        <span class="nav-pill-bg" aria-hidden="true"></span>
+        <a href="#/home" data-route="home">首页</a>
+        <a href="#/news" data-route="news">资讯</a>
+        <a href="#/market" data-route="market">市场</a>
+        <a href="#/events" data-route="events">事件</a>
+        <a href="#/companies" data-route="companies">公司</a>
+        <a href="#/industries" data-route="industries">行业</a>
+        <a href="#/watchlist" data-route="watchlist">自选</a>
+        <a href="#/admin/automation" data-route="automation">自动化</a>
+        <a href="#/daily" data-route="daily">日报</a>
+        <a href="#/admin" data-route="admin">后台</a>
+      </nav>
+      <div class="topbar-actions">
+        <div class="searchbox">
+          <input id="searchInput" type="search" placeholder="搜索公司 / 事件…" onkeydown="if(event.key==='Enter')doSearch()" />
+          <button onclick="doSearch()" aria-label="搜索">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </div>
+        <button id="themeSwitch" class="lg-switch" type="button" aria-label="切换浅色或深色主题" aria-pressed="false">
+          <span class="lg-sw-knob" aria-hidden="true">
+            <span class="lg-sw-ic is-sun">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </span>
+            <span class="lg-sw-ic is-moon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </span>
+          </span>
+          <span class="lg-sw-label">浅色</span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <div class="ticker-shell">
+    <div id="marketTicker" class="ticker"></div>
+  </div>
+
+  <main id="view" class="view"></main>
+
+  <footer class="footer">
+    <div>FinHOT · 基于 <a href="https://github.com/KKKKhazix/AIHOT" target="_blank" rel="noopener">AIHOT</a> 开源框架构建</div>
+    <div class="disclaimer">金融事实来自公开信源，AI 解读仅供参考，不构成投资建议。</div>
+  </footer>
+
+  <script src="/refract.js"></script>
+  <script src="/motion.js"></script>
+  <script src="/ticker-render.js"></script>
+  <script src="/watchlist.js"></script>
+  <script src="/digest-status.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

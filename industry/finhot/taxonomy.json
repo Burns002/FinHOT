@@ -1,0 +1,37 @@
+{
+  "CATEGORIES": [
+    {"key":"macro","label":"宏观","section":"今日宏观","guide":"与经济总量、政策、央行相关的资讯。含中国经济、美国经济、欧洲经济、全球经济、央行、利率、通胀、就业、GDP、财政政策、货币政策。央行降准降息、PMI、CPI、非农等归此。"},
+    {"key":"market","label":"市场","section":"全球市场","guide":"与资产价格、行情、交易相关的资讯。含 A股、港股、美股、债券、外汇、黄金、原油、加密资产。指数涨跌、金价油价、汇率变动归此。"},
+    {"key":"industry","label":"行业","section":"今日行业","guide":"聚焦某个行业或产业链的资讯。含 AI、半导体、新能源、汽车、医药、消费、地产、银行、券商、保险、军工、通信。产业链、供需、政策归此。"},
+    {"key":"company","label":"公司","section":"公司动态","guide":"聚焦单一上市公司、科技公司或其他有金融市场影响力公司的资讯。业绩、融资、产品、管理层、监管处罚归此。"}
+  ],
+  "CATEGORY_TAGS": [
+    {"key":"macro","label":"宏观"},{"key":"market","label":"市场"},{"key":"industry","label":"行业"},{"key":"company","label":"公司"}
+  ],
+  "TOPIC_TAGS": [
+    {"key":"china_econ","label":"中国经济"},{"key":"us_econ","label":"美国经济"},{"key":"euro_econ","label":"欧洲经济"},
+    {"key":"global_econ","label":"全球经济"},{"key":"central_bank","label":"央行"},{"key":"rates","label":"利率"},
+    {"key":"inflation","label":"通胀"},{"key":"employment","label":"就业"},{"key":"gdp","label":"GDP"},
+    {"key":"fiscal","label":"财政政策"},{"key":"monetary","label":"货币政策"},
+    {"key":"a_share","label":"A股"},{"key":"hk_share","label":"港股"},{"key":"us_share","label":"美股"},
+    {"key":"bond","label":"债券"},{"key":"fx","label":"外汇"},{"key":"gold","label":"黄金"},{"key":"oil","label":"原油"},{"key":"crypto","label":"加密资产"},
+    {"key":"ai","label":"AI"},{"key":"semiconductor","label":"半导体"},{"key":"newenergy","label":"新能源"},
+    {"key":"auto","label":"汽车"},{"key":"pharma","label":"医药"},{"key":"consumer","label":"消费"},
+    {"key":"realestate","label":"地产"},{"key":"bank","label":"银行"},{"key":"broker","label":"券商"},
+    {"key":"insurance","label":"保险"},{"key":"military","label":"军工"},{"key":"telecom","label":"通信"}
+  ],
+  "ENTITY_TAGS": [
+    {"key":"nvidia","label":"英伟达"},{"key":"tsmc","label":"台积电"},{"key":"smci","label":"超微电脑"},
+    {"key":"icbc","label":"工商银行"},{"key":"cmbank","label":"招商银行"},{"key":"byd","label":"比亚迪"},
+    {"key":"catl","label":"宁德时代"},{"key":"tencent","label":"腾讯"},{"key":"alibaba","label":"阿里巴巴"},
+    {"key":"pinduoduo","label":"拼多多"},{"key":"jpm","label":"摩根大通"},{"key":"novo","label":"诺和诺德"}
+  ],
+  "ITEM_TYPES": [
+    {"key":"policy","label":"政策/公告","weight":1.2},
+    {"key":"earnings","label":"业绩/财报","weight":1.15},
+    {"key":"market_move","label":"行情异动","weight":1.0},
+    {"key":"event","label":"事件/动态","weight":1.0},
+    {"key":"analysis","label":"分析/解读","weight":0.9},
+    {"key":"social","label":"社媒/讨论","weight":0.5}
+  ]
+}

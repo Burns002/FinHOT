@@ -1,0 +1,16 @@
+{
+  "topics": [
+    {"group":"company","slug":"nvidia","name":"英伟达","entityId":"nvidia","tags":["semiconductor","ai"]},
+    {"group":"company","slug":"byd","name":"比亚迪","entityId":"byd","tags":["newenergy","auto"]},
+    {"group":"company","slug":"catl","name":"宁德时代","entityId":"catl","tags":["newenergy"]},
+    {"group":"company","slug":"alibaba","name":"阿里巴巴","entityId":"alibaba","tags":["consumer","telecom","ai"]},
+    {"group":"company","slug":"cmbank","name":"招商银行","entityId":"cmbank","tags":["bank"]},
+    {"group":"field","slug":"ai","name":"人工智能","tags":["ai"]},
+    {"group":"field","slug":"semiconductor","name":"半导体","tags":["semiconductor"]},
+    {"group":"field","slug":"newenergy","name":"新能源","tags":["newenergy","auto"]},
+    {"group":"field","slug":"bank","name":"银行","tags":["bank"]},
+    {"group":"field","slug":"pharma","name":"医药","tags":["pharma"]},
+    {"group":"field","slug":"gold","name":"黄金","tags":["gold"]},
+    {"group":"field","slug":"monetary","name":"货币政策","tags":["central_bank","monetary","rates"]}
+  ]
+}

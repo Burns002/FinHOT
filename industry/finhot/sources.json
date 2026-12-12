@@ -1,0 +1,25 @@
+{
+  "note": "首次启动导入的示范金融信源（AIHOT 格式）。已存在的不覆盖。上线后多用后台‘信源’页管理。tier 映射：T1=官方一手(S)，T2=媒体/机构(A/B)，EXCLUDE 不参与精选。",
+  "sources": [
+    {"id":"pbc","name":"中国人民银行","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.pbc.gov.cn"}},
+    {"id":"nbs","name":"国家统计局","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.stats.gov.cn"}},
+    {"id":"csrc","name":"中国证监会","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.csrc.gov.cn"}},
+    {"id":"nfra","name":"国家金融监督管理总局","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.nfra.gov.cn"}},
+    {"id":"sse","name":"上海证券交易所","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.sse.com.cn"}},
+    {"id":"szse","name":"深圳证券交易所","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.szse.cn"}},
+    {"id":"hkex","name":"香港交易所","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.hkex.com.hk"}},
+    {"id":"fed","name":"美联储","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.federalreserve.gov"}},
+    {"id":"sec","name":"美国证券交易委员会","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.sec.gov"}},
+    {"id":"ecb","name":"欧洲央行","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.ecb.europa.eu"}},
+    {"id":"ir_nvidia","name":"NVIDIA Investor Relations","kind":"web_list","tier":"T1","first_party":true,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://investor.nvidia.com"}},
+    {"id":"reuters","name":"Reuters","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.reuters.com"}},
+    {"id":"bloomberg","name":"Bloomberg","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.bloomberg.com"}},
+    {"id":"ft","name":"Financial Times","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.ft.com"}},
+    {"id":"cnbc","name":"CNBC","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.cnbc.com"}},
+    {"id":"cls","name":"财联社","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.cls.cn"}},
+    {"id":"stcn","name":"证券时报","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.stcn.com"}},
+    {"id":"yicai","name":"第一财经","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://www.yicai.com"}},
+    {"id":"industry_media","name":"行业媒体（示例）","kind":"rss","tier":"T2","first_party":false,"participation_mode":"editorial","site_fulltext":false,"config":{"url":"https://example.com/industry"}},
+    {"id":"social","name":"社交平台（补充，降权）","kind":"x_search","tier":"EXCLUDE","first_party":false,"participation_mode":"hot_signal","site_fulltext":false,"config":{"query":"finance"}}
+  ]
+}

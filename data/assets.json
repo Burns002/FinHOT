@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "note": "FinHOT Asset Registry（Step 8.3.2）。人工审定的稳定资产登记表。symbol 仅在项目数据有可靠依据时填写；exchange 一律 null（项目无交易所代码数据）。详见 docs/Step8.3.1-asset-registry-audit.md。",
+  "assets": [
+    {
+      "id": "nvidia",
+      "name": "英伟达",
+      "assetType": "stock",
+      "symbol": "NVDA",
+      "market": "US",
+      "exchange": null,
+      "companyId": "nvidia",
+      "aliases": ["NVIDIA", "英伟达", "NVDA"]
+    },
+    {
+      "id": "tsmc",
+      "name": "台积电",
+      "assetType": "stock",
+      "symbol": "TSM",
+      "market": "US",
+      "exchange": null,
+      "companyId": "tsmc",
+      "aliases": ["台积电", "TSMC", "TSM"]
+    },
+    {
+      "id": "smci",
+      "name": "超微电脑",
+      "assetType": "stock",
+      "symbol": "SMCI",
+      "market": "US",
+      "exchange": null,
+      "companyId": "smci",
+      "aliases": ["超微", "Supermicro", "SMCI"]
+    },
+    {
+      "id": "icbc",
+      "name": "工商银行",
+      "assetType": "stock",
+      "symbol": "601398",
+      "market": "CN",
+      "exchange": null,
+      "companyId": "icbc",
+      "aliases": ["工商银行", "ICBC", "601398"]
+    },
+    {
+      "id": "cmbank",
+      "name": "招商银行",
+      "assetType": "stock",
+      "symbol": "600036",
+      "market": "CN",
+      "exchange": null,
+      "companyId": "cmbank",
+      "aliases": ["招商银行", "招行", "600036", "CMB"]
+    },
+    {
+      "id": "byd",
+      "name": "比亚迪",
+      "assetType": "stock",
+      "symbol": "002594",
+      "market": "CN",
+      "exchange": null,
+      "companyId": "byd",
+      "aliases": ["比亚迪", "BYD", "002594"]
+    },
+    {
+      "id": "catl",
+      "name": "宁德时代",
+      "assetType": "stock",
+      "symbol": "300750",
+      "market": "CN",
+      "exchange": null,
+      "companyId": "catl",
+      "aliases": ["宁德时代", "CATL", "300750"]
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯控股",
+      "assetType": "stock",
+      "symbol": "00700",
+      "market": "HK",
+      "exchange": null,
+      "companyId": "tencent",
+      "aliases": ["腾讯", "Tencent", "00700"]
+    },
+    {
+      "id": "alibaba-hk",
+      "name": "阿里巴巴",
+      "assetType": "stock",
+      "symbol": "09988",
+      "market": "HK",
+      "exchange": null,
+      "companyId": "alibaba",
+      "aliases": ["阿里巴巴", "阿里", "Alibaba", "09988"]
+    },
+    {
+      "id": "alibaba-us",
+      "name": "阿里巴巴",
+      "assetType": "stock",
+      "symbol": "BABA",
+      "market": "US",
+      "exchange": null,
+      "companyId": "alibaba",
+      "aliases": ["阿里巴巴", "阿里", "Alibaba", "BABA"]
+    },
+    {
+      "id": "pinduoduo",
+      "name": "拼多多",
+      "assetType": "stock",
+      "symbol": "PDD",
+      "market": "US",
+      "exchange": null,
+      "companyId": "pinduoduo",
+      "aliases": ["拼多多", "PDD", "Temu"]
+    },
+    {
+      "id": "jpm",
+      "name": "摩根大通",
+      "assetType": "stock",
+      "symbol": "JPM",
+      "market": "US",
+      "exchange": null,
+      "companyId": "jpm",
+      "aliases": ["摩根大通", "JPMorgan", "JPM"]
+    },
+    {
+      "id": "novo",
+      "name": "诺和诺德",
+      "assetType": "stock",
+      "symbol": "NVO",
+      "market": "US",
+      "exchange": null,
+      "companyId": "novo",
+      "aliases": ["诺和诺德", "Novo Nordisk", "NVO"]
+    },
+
+    {
+      "id": "sh-comp",
+      "name": "上证指数",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "sz-comp",
+      "name": "深证成指",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "chinext",
+      "name": "创业板指",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "star50",
+      "name": "科创50",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "csi300",
+      "name": "沪深300",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "csi500",
+      "name": "中证500",
+      "assetType": "index",
+      "symbol": null,
+      "market": "CN",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "hsi",
+      "name": "恒生指数",
+      "assetType": "index",
+      "symbol": null,
+      "market": "HK",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "hstech",
+      "name": "恒生科技",
+      "assetType": "index",
+      "symbol": null,
+      "market": "HK",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "hscei",
+      "name": "国企指数",
+      "assetType": "index",
+      "symbol": null,
+      "market": "HK",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "dji",
+      "name": "道琼斯",
+      "assetType": "index",
+      "symbol": null,
+      "market": "US",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "ixic",
+      "name": "纳斯达克",
+      "assetType": "index",
+      "symbol": null,
+      "market": "US",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "sp500",
+      "name": "标普500",
+      "assetType": "index",
+      "symbol": null,
+      "market": "US",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "ndx100",
+      "name": "纳斯达克100",
+      "assetType": "index",
+      "symbol": null,
+      "market": "US",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+
+    {
+      "id": "gold",
+      "name": "黄金",
+      "assetType": "commodity",
+      "symbol": null,
+      "market": "GLOBAL",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "silver",
+      "name": "白银",
+      "assetType": "commodity",
+      "symbol": null,
+      "market": "GLOBAL",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "wti",
+      "name": "原油",
+      "assetType": "commodity",
+      "symbol": null,
+      "market": "GLOBAL",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "copper",
+      "name": "铜",
+      "assetType": "commodity",
+      "symbol": null,
+      "market": "GLOBAL",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+
+    {
+      "id": "usd-cny",
+      "name": "USD/CNY",
+      "assetType": "fx",
+      "symbol": "USD/CNY",
+      "market": "FX",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "eur-usd",
+      "name": "EUR/USD",
+      "assetType": "fx",
+      "symbol": "EUR/USD",
+      "market": "FX",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    },
+    {
+      "id": "usd-jpy",
+      "name": "USD/JPY",
+      "assetType": "fx",
+      "symbol": "USD/JPY",
+      "market": "FX",
+      "exchange": null,
+      "companyId": null,
+      "aliases": []
+    }
+  ]
+}

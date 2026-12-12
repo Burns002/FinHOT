@@ -1,0 +1,5 @@
+{
+  "leaderboard": false,
+  "codexResetMonitor": false,
+  "notes": "金融站不需要 AIHOT 面向 AI 行业的‘模型榜’与‘Codex 重置监控’两个模块，按 architecture.md 说明关闭，导航、定时任务、接口、站点地图随之关闭。"
+}

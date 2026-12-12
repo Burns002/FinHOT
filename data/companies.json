@@ -1,0 +1,16 @@
+{
+  "companies": [
+    {"id":"nvidia","name":"英伟达","ticker":"NVDA","exchange":"美股","industry":"半导体","aliases":["NVIDIA","英伟达","NVDA"],"profile":"全球 GPU 与 AI 加速计算龙头，数据中心与游戏显卡双主业，AI 算力需求核心受益方。"},
+    {"id":"tsmc","name":"台积电","ticker":"TSM","exchange":"美股","industry":"半导体","aliases":["台积电","TSMC","TSM"],"profile":"全球最大晶圆代工厂，先进制程（3nm/2nm）核心供应商。"},
+    {"id":"smci","name":"超微电脑","ticker":"SMCI","exchange":"美股","industry":"半导体","aliases":["超微","Supermicro","SMCI"],"profile":"服务器与 AI 整机柜方案厂商，受益于 AI 数据中心建设。"},
+    {"id":"icbc","name":"工商银行","ticker":"601398","exchange":"A股","industry":"银行","aliases":["工商银行","ICBC","601398"],"profile":"中国资产规模最大的商业银行，零售与对公业务均衡。"},
+    {"id":"cmbank","name":"招商银行","ticker":"600036","exchange":"A股","industry":"银行","aliases":["招商银行","招行","600036","CMB"],"profile":"以零售业务见长的股份制银行，财富管理优势突出。"},
+    {"id":"byd","name":"比亚迪","ticker":"002594","exchange":"A股","industry":"新能源","aliases":["比亚迪","BYD","002594"],"profile":"新能源汽车与动力电池龙头，垂直整合产业链。"},
+    {"id":"catl","name":"宁德时代","ticker":"300750","exchange":"A股","industry":"新能源","aliases":["宁德时代","CATL","300750"],"profile":"全球动力电池装机量第一，储能业务快速扩张。"},
+    {"id":"tencent","name":"腾讯控股","ticker":"00700","exchange":"港股","industry":"通信","aliases":["腾讯","Tencent","00700"],"profile":"中国互联网与游戏巨头，微信生态核心。"},
+    {"id":"alibaba","name":"阿里巴巴","ticker":"09988","exchange":"港股","industry":"消费","aliases":["阿里巴巴","阿里","Alibaba","09988","BABA"],"profile":"电商与云计算龙头，云业务与 AI 投入加大。"},
+    {"id":"pinduoduo","name":"拼多多","ticker":"PDD","exchange":"美股","industry":"消费","aliases":["拼多多","PDD","Temu"],"profile":"社交电商与出海（Temu）双轮驱动。"},
+    {"id":"jpm","name":"摩根大通","ticker":"JPM","exchange":"美股","industry":"银行","aliases":["摩根大通","JPMorgan","JPM"],"profile":"美国资产规模最大的银行控股公司之一。"},
+    {"id":"novo","name":"诺和诺德","ticker":"NVO","exchange":"美股","industry":"医药","aliases":["诺和诺德","Novo Nordisk","NVO"],"profile":"GLP-1 减重与糖尿病药物龙头。"}
+  ]
+}

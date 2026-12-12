@@ -1,0 +1,12 @@
+{
+  "industries": [
+    {"id":"ai","name":"人工智能","aliases":["AI","人工智能","大模型"],"chain":["算力芯片/服务器","模型与算法","云服务/IDC","应用落地"],"hotness":92,"companies":["nvidia","tsmc","smci","alibaba"]},
+    {"id":"semi","name":"半导体","aliases":["半导体","芯片"],"chain":["半导体材料/设备","晶圆制造","芯片设计","封测"],"hotness":88,"companies":["nvidia","tsmc","smci"]},
+    {"id":"newenergy","name":"新能源","aliases":["新能源","电动车","光伏"],"chain":["锂矿/材料","电池","整车制造","充电/储能"],"hotness":74,"companies":["byd","catl"]},
+    {"id":"pharma","name":"医药","aliases":["医药","生物科技"],"chain":["创新药","CXO","医疗器械","零售药房"],"hotness":68,"companies":["novo"]},
+    {"id":"realestate","name":"房地产","aliases":["房地产","地产"],"chain":["土地/建材","开发","物业/中介","REITs"],"hotness":55,"companies":[]},
+    {"id":"bank","name":"银行","aliases":["银行","金融"],"chain":["负债端","信贷","财富管理","同业"],"hotness":61,"companies":["icbc","cmbank","jpm"]},
+    {"id":"consumer","name":"消费","aliases":["消费","零售"],"chain":["品牌/渠道","供应链","平台","服务"],"hotness":63,"companies":["alibaba","pinduoduo","tencent"]},
+    {"id":"telecom","name":"通信","aliases":["通信","互联网"],"chain":["基础设施","平台","应用"],"hotness":58,"companies":["tencent","alibaba"]}
+  ]
+}
