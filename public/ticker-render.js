@@ -9,7 +9,7 @@
 //   - 不泄露内部字段（lastKnownFrom / snapshotId / provider / provenance / reasonCode / providerSymbol）。
 //   - seed 不展示旧行情数字，改为明确提示；stale / unavailable 保留行情仅追加最小提示。
 
-function esc(s) {
+function _tickerEsc(s) {
   return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
 
@@ -20,7 +20,7 @@ function tickerQuoteSpan(q) {
   const cls = pct > 0 ? 'up' : pct < 0 ? 'down' : '';
   const sign = pct > 0 ? '+' : '';
   const pctStr = sign + Number(pct).toFixed(2) + '%';
-  return `<span class="q"><span class="nm">${esc(nm)}</span><span class="${cls}">${val} ${pctStr}</span></span>`;
+  return `<span class="q"><span class="nm">${_tickerEsc(nm)}</span><span class="${cls}">${val} ${pctStr}</span></span>`;
 }
 
 function buildTickerHTML(m) {
@@ -43,7 +43,7 @@ function buildTickerHTML(m) {
     if (quality.hasUnavailable) hints.push('部分行情暂不可用');
     if (quality.hasLastKnown || quality.hasFreshnessStale) hints.push('部分行情使用最近一次已知数据');
     if (hints.length) {
-      return items + `<span class="q tk-hint">${esc(hints.join(' · '))}</span>`;
+      return items + `<span class="q tk-hint">${_tickerEsc(hints.join(' · '))}</span>`;
     }
   }
 

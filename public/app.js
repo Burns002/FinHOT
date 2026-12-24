@@ -305,7 +305,7 @@ async function generatePersonalDigest() {
   const btn = document.getElementById('genDigestBtn');
   if (btn) { btn.disabled = true; btn.textContent = '生成中…'; }
   try {
-    const r = await apiPost('/api/digest/generate');
+    const r = await apiPost('digest/generate');
     if (r.digest && r.digest.status === 'NO_PERSONALIZATION_DATA') {
       alert('当前自选列表为空，请先在公司或行业页添加至少一个关注项后再生成个人简报。');
     }
@@ -721,9 +721,9 @@ function router() {
   if (parts[0] === '' || parts[0] === 'home') return home();
   if (parts[0] === 'news') return news();
   if (parts[0] === 'market') return market();
-  if (parts[0] === 'events') return parts[1] ? eventDetail(parts[1]) : events();
-  if (parts[0] === 'companies') return parts[1] ? companyDetail(parts[1]) : companies();
-  if (parts[0] === 'industries') return parts[1] ? industryDetail(parts[1]) : industries();
+  if (parts[0] === 'events' || parts[0] === 'event') return parts[1] ? eventDetail(parts[1]) : events();
+  if (parts[0] === 'companies' || parts[0] === 'company') return parts[1] ? companyDetail(parts[1]) : companies();
+  if (parts[0] === 'industries' || parts[0] === 'industry') return parts[1] ? industryDetail(parts[1]) : industries();
   if (parts[0] === 'search') return search(q.get('q') || '');
   if (parts[0] === 'watchlist') return watchlist();
   if (parts[0] === 'admin' && parts[1] === 'automation') return automation();

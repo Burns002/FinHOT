@@ -7,10 +7,11 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
+    "test": "node scripts/test.mjs",
     "pipeline": "node -e \"import('./lib/pipeline.js').then(m=>m.runPipeline()).then(r=>{console.log(JSON.stringify(r.stats,null,2)); console.log('events:', r.state.events.map(e=>e.title+' hot='+e.hotness+' src='+e.sourceCount));})\""
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.12"
   },
   "license": "MIT",
   "dependencies": {
